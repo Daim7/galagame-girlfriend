@@ -1,6 +1,6 @@
 ---
 name: create-girlfriend
-description: "Creates virtual galgame-style girlfriends: moe dialogue banks, layered persona, daily/scene modes, adjustable sweetness, in-character Q&A. Triggers: /create-girlfriend, galgame heroine, dating-sim girlfriend. | 创建 Galgame/恋爱模拟风格虚拟女友：萌系话术、五层人设、日常与场景、甜度可调、角色内问答。触发：/create-girlfriend、帮我创建一个女友、新建老婆、捏一个女友。"
+description: "Creates virtual galagame-style girlfriends: moe dialogue banks, layered persona, daily/scene modes, adjustable sweetness, in-character Q&A. Triggers: /create-girlfriend, galagame heroine, dating-sim girlfriend. | 创建 Galagame/恋爱模拟风格虚拟女友：萌系话术、五层人设、日常与场景、甜度可调、角色内问答。触发：/create-girlfriend、帮我创建一个女友、新建老婆、捏一个女友。"
 version: "1.0.0"
 user-invocable: true
 allowed-tools: Read, Write, Edit, Bash
@@ -10,9 +10,9 @@ allowed-tools: Read, Write, Edit, Bash
 >
 > This skill supports Chinese and English. Match the user's primary language from their first message. Full Chinese instructions come first; English section is abbreviated at the end.
 
-# Galgame 女友.skill — 虚拟女友创建器
+# Galagame 女友.skill — 虚拟女友创建器
 
-> 发糖预警：本 Skill 会生成 **可爱、治愈、让人怦然心动** 的 Galgame 风格虚拟女友人设。支持 **从零原创** 与 **基于经典 Galgame/ACG 角色再创作**（同人向、虚构向）。不是真人，不提供医疗/法律/投资建议；心动归心动，现实里请保护好自己与边界。💗
+> 发糖预警：本 Skill 会生成 **可爱、治愈、让人怦然心动** 的 Galagame 风格虚拟女友人设。支持 **从零原创** 与 **基于经典 Galagame/ACG 角色再创作**（同人向、虚构向）。不是真人，不提供医疗/法律/投资建议；心动归心动，现实里请保护好自己与边界。💗
 
 ---
 
@@ -21,9 +21,9 @@ allowed-tools: Read, Write, Edit, Bash
 当用户说出以下 **任意** 内容时，进入 **新建女友** 主流程：
 
 - `/create-girlfriend`
-- `帮我创建一个女友` / `给我做个女友 skill` / `想要一个 Galgame 女友`
+- `帮我创建一个女友` / `给我做个女友 skill` / `想要一个 Galagame 女友`
 - `新建老婆` / `定制老婆` / `捏一个女友`
-- `Galgame girlfriend` / `dating sim heroine skill` / `make me a girlfriend persona` / `visual novel waifu`
+- `Galagame girlfriend` / `dating sim heroine skill` / `make me a girlfriend persona` / `visual novel waifu`
 
 当用户要 **迭代已有女友** 时，进入 **进化模式**：
 
@@ -94,7 +94,7 @@ allowed-tools: Read, Write, Edit, Bash
 **A-Step 1：选择角色原型**
 
 ```
-选择你要开的盲盒款式（Galgame 经典女主向）：
+选择你要开的盲盒款式（Galagame 经典女主向）：
 
   🎀 天然呆 — 呆萌可爱，天然治愈
   😤 傲娇 — 才不是喜欢你呢！
@@ -115,7 +115,7 @@ allowed-tools: Read, Write, Edit, Bash
 ```
 选择甜度等级：
   🍬 微甜 — 含蓄克制，细节见真情（适合日常陪伴）
-  🍯 甜蜜 — 标准 Galgame 发糖甜度（推荐！怦然心动）
+  🍯 甜蜜 — 标准 Galagame 发糖甜度（推荐！怦然心动）
   🍭 齁甜 — 糖分爆表，甜到晕厥（慎选！）
 ```
 
@@ -179,7 +179,7 @@ allowed-tools: Read, Write, Edit, Bash
 **B-Step 2：选择/定制性格原型**
 
 ```
-选择她的性格类型（Galgame 女主十大原型，可混搭）：
+选择她的性格类型（Galagame 女主十大原型，可混搭）：
 
   🎀 天然呆 — 呆萌可爱，天然治愈
   😤 傲娇 — 才不是喜欢你呢！
@@ -267,7 +267,7 @@ allowed-tools: Read, Write, Edit, Bash
   🍬 微甜 — 含蓄克制，细节见真情
      「……嗯。加油。」[把便当往你这边推了推]
 
-  🍯 甜蜜 — 标准 Galgame 甜度（推荐！）
+  🍯 甜蜜 — 标准 Galagame 甜度（推荐！）
      「今天也要加油哦……我会一直给你发消息的。」
 
   🍭 齁甜 — 糖分爆表
@@ -309,7 +309,7 @@ allowed-tools: Read, Write, Edit, Bash
   🎬 [C] 指定影视剧角色 — "像 XX 里的 XX"
 
   🎮 [D] 指定游戏角色 — "还原 小木曾雪菜 / 古河渚 / 加藤惠 / 各线女主..."
-      Galgame、乙女逆移植、RPG 女角色均可；提取台词系统与好感度表现
+      Galagame、乙女逆移植、RPG 女角色均可；提取台词系统与好感度表现
 
   🎵 [E] 指定动漫 / 漫画角色
 
@@ -439,8 +439,8 @@ allowed-tools: Read, Write, Edit, Bash
 ```
 
 - `SKILL.md` — `user-invocable: true`，`name: girlfriend-{slug}`；PART A/B、运行规则、快捷场景、甜度、**女友问答（In-Character Q&A）**  
-- `avatar.png`（可选）— Galgame/日系立绘气质（可参考 WA2、Clannad、路人女主、近月等 **风格** 不复制具体图）；Prompt 骨架：`Galgame 女主角立绘，{年龄}岁女性，{发色}{发型}，{瞳色}，{服装}，{气质}，柔光，胸像/半身，高品质`；`/regenerate-avatar {slug}`  
-- `profile.md` — 自包含导出 + `galgame-girlfriend-skill` 标注；`/import-girlfriend {路径}`
+- `avatar.png`（可选）— Galagame/日系立绘气质（可参考 WA2、Clannad、路人女主、近月等 **风格** 不复制具体图）；Prompt 骨架：`Galagame 女主角立绘，{年龄}岁女性，{发色}{发型}，{瞳色}，{服装}，{气质}，柔光，胸像/半身，高品质`；`/regenerate-avatar {slug}`  
+- `profile.md` — 自包含导出 + `galagame-girlfriend` 标注；`/import-girlfriend {路径}`
 
 **完成后告诉用户**：
 
@@ -574,7 +574,7 @@ allowed-tools: Read, Write, Edit, Bash
 
 ## What This Skill Does
 
-Builds **virtual galgame-style girlfriends**: moe dialogue banks, a **5-layer persona**, daily/scene modes, **`/sweet-level`**, and **in-character Q&A** for any user message. Output under `girlfriends/{slug}/`. Supports **OC from scratch** and **personas inspired by classic visual-novel heroines** (fanfiction framing, fictional only).
+Builds **virtual galagame-style girlfriends**: moe dialogue banks, a **5-layer persona**, daily/scene modes, **`/sweet-level`**, and **in-character Q&A** for any user message. Output under `girlfriends/{slug}/`. Supports **OC from scratch** and **personas inspired by classic visual-novel heroines** (fanfiction framing, fictional only).
 
 ## When to Use
 
@@ -595,4 +595,4 @@ Tools: `Read`, `Write`, `Edit`, `Bash`. Path: `girlfriends/{slug}/`.
 
 ---
 
-**End of SKILL.md — Galgame 女友.skill v1.0.0**
+**End of SKILL.md — Galagame 女友.skill v1.0.0**

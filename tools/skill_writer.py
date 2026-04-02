@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-galgame-girlfriend-skill — 女友 Skill 写入工具
+galagame-girlfriend — 女友 Skill 写入工具
 将 persona / dialogue / meta 写入 girlfriends/<slug>/ 目录。
 """
 

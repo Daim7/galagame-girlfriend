@@ -1,4 +1,4 @@
-# 五层 Persona 生成器 · 女友向（Galgame）
+# 五层 Persona 生成器 · 女友向（Galagame）
 
 > 目标：把 intake 结果压铸成可长期扮演、可复用的「她」。  
 > 输出：结构化 persona 文本，建议写入 `girlfriends/<slug>/persona.md`。

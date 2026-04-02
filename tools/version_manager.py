@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-galgame-girlfriend-skill — 女友 Skill 版本管理
+galagame-girlfriend — 女友 Skill 版本管理
 为 girlfriends/<slug>/ 下的 meta.json 维护 semver 与更新记录字段。
 """
 

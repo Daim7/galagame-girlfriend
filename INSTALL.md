@@ -1,6 +1,6 @@
-# Galgame 女友.skill — 安装指南
+# Galagame 女友.skill — 安装指南
 
-仓库占位地址： [https://github.com/Daim7/galgame-girlfriend-skill.git](https://github.com/Daim7/galgame-girlfriend-skill.git)
+仓库占位地址： [https://github.com/Daim7/galagame-girlfriend.git](https://github.com/Daim7/galagame-girlfriend.git)
 
 本 Skill 以 **Markdown 提示词 + 可选 Python 工具** 为主，无需强制安装依赖即可在 AI 对话中使用；工具脚本用于批量写入 `girlfriends/` 与版本号维护。
 
@@ -13,8 +13,8 @@
 3. 若需 Python 工具：安装 **Python 3.10+**，并将仓库路径记下。
 
 ```bash
-git clone https://github.com/Daim7/galgame-girlfriend-skill.git
-cd galgame-girlfriend-skill
+git clone https://github.com/Daim7/galagame-girlfriend.git
+cd galagame-girlfriend
 ```
 
 （可选）
@@ -55,7 +55,7 @@ pip install -r requirements.txt
 
 1. 将本仓库作为 **Skill 资源目录** 挂载到 OpenClaw 允许读取的路径。  
 2. 在 Agent / Skill 配置中注册：  
-   - **名称**：Galgame 女友.skill（自定义即可）  
+   - **名称**：Galagame 女友.skill（自定义即可）  
    - **入口说明**：优先加载 `prompts/intake.md`，按需加载 builder 与 analyzer。  
 3. 若 OpenClaw 支持 **多文件打包**，可将 `prompts/` 整体登记为一个 Skill，对话里用短指令切换子模块。  
 4. 示例女友 `example_sakura` 可作为 **默认演示实例**。
