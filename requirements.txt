@@ -1,0 +1,2 @@
+# galgame-girlfriend-skill — optional CLI helpers
+# Python 3.10+ recommended

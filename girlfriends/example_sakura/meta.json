@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "name": "小樱",
+  "slug": "example_sakura",
+  "archetype": "天然呆",
+  "sweet_level": "sweet",
+  "relationship": "女朋友",
+  "age": 20,
+  "notes": "示例角色：料理苦手的美食系大学生，粉双马尾与丝带标志物。",
+  "version": "1.0.0",
+  "updated_at": "2026-04-02T00:00:00+00:00",
+  "change_log": [
+    {
+      "at": "2026-04-02T00:00:00+00:00",
+      "version": "1.0.0",
+      "note": "初始示例导入"
+    }
+  ]
+}
